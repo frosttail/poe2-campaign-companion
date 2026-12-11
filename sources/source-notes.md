@@ -1,0 +1,73 @@
+# Source notes
+Source: https://youtu.be/Hmzh_fFnAeo
+The supplied source is an HTML export of an automatic Thai transcript, not a verified video transcription. It contains 68 chapter headings. The readable file preserves text order, including timestamps and transcription errors. The original is retained unchanged. Neither visual map layouts nor compatibility with patch 1.0 have been independently verified. Treat the route as the video author's route, not a universal optimal route. Do not invent missing information. Distinguish required quest steps, optional rewards, build-dependent advice and uncertain interpretations.
+
+## Chapter index
+- ส่วนเนื้อหาที่ 1: Intro
+- ส่วนเนื้อหาที่ 2: กฏข้อ 1 บริหาร EXP
+- ส่วนเนื้อหาที่ 3: กฏข้อ 2 จัดกระเป๋าและไม่แช่ในเมือง
+- ส่วนเนื้อหาที่ 4: กฏข้อ 3 รู้จัก Base ไอเทมและเช็คร้านค้าบ่อยๆ
+- ส่วนเนื้อหาที่ 5: สอนวิ่ง ACT 1 - 4
+- ส่วนเนื้อหาที่ 6: Act 1 : Riverbank
+- ส่วนเนื้อหาที่ 7: บอสตัวแรก Miller
+- ส่วนเนื้อหาที่ 8: Clearfell : เมืองแรก
+- ส่วนเนื้อหาที่ 9: Grelwood
+- ส่วนเนื้อหาที่ 10: Redvale
+- ส่วนเนื้อหาที่ 11: ส่งเควส Redvale
+- ส่วนเนื้อหาที่ 12: Grimtangle
+- ส่วนเนื้อหาที่ 13: Cemetery of the Eternals
+- ส่วนเนื้อหาที่ 14: ซัพเจมการันตีของสุสานภรรยา
+- ส่วนเนื้อหาที่ 15: Lachlann วิธี skip
+- ส่วนเนื้อหาที่ 16: Hunting Ground / บอสแต้มสกิล / Freythorn / Spirit
+- ส่วนเนื้อหาที่ 17: Ogham Farmlands / เควส una / แต้มสกิล
+- ส่วนเนื้อหาที่ 18: Ogham Village / เควส renly / บอส
+- ส่วนเนื้อหาที่ 19: Manor Rampart / เก็บเวล 12
+- ส่วนเนื้อหาที่ 20: Ogham Manor / บอส Candlemass / Geonor
+- ส่วนเนื้อหาที่ 21: จบ Act 1 Geonor
+- ส่วนเนื้อหาที่ 22: เริ่ม Act 2
+- ส่วนเนื้อหาที่ 23: Vastiri Outskirts
+- ส่วนเนื้อหาที่ 24: บอสไฮยีน่า
+- ส่วนเนื้อหาที่ 25: เข้าเมือง Adura Caravan
+- ส่วนเนื้อหาที่ 26: Mawdun Quarry / Mawdun Mine
+- ส่วนเนื้อหาที่ 27: กลับเมืองจัดกระเป๋า
+- ส่วนเนื้อหาที่ 28: Traitor's Passage
+- ส่วนเนื้อหาที่ 29: The Halani Gates
+- ส่วนเนื้อหาที่ 30: Keth / ตีบอส / หา relic
+- ส่วนเนื้อหาที่ 31: Lost city / Buried Shrine / บอส
+- ส่วนเนื้อหาที่ 32: Mastodon Badlands
+- ส่วนเนื้อหาที่ 33: Bone pits
+- ส่วนเนื้อหาที่ 34: Valley Titan
+- ส่วนเนื้อหาที่ 35: Titan Grotto
+- ส่วนเนื้อหาที่ 36: Deshar
+- ส่วนเนื้อหาที่ 37: Path of Mourning
+- ส่วนเนื้อหาที่ 38: Spire of Deshar / ต้านธาตุสายฟ้า / บอส
+- ส่วนเนื้อหาที่ 39: Dreadnought จบ Act 2 เวล 29.5
+- ส่วนเนื้อหาที่ 40: จบ Act 2
+- ส่วนเนื้อหาที่ 41: เริ่ม Act 3 / SandSwept
+- ส่วนเนื้อหาที่ 42: Jungleruin
+- ส่วนเนื้อหาที่ 43: Venom Crypt
+- ส่วนเนื้อหาที่ 44: Infested Barren
+- ส่วนเนื้อหาที่ 45: Chimera Wetland
+- ส่วนเนื้อหาที่ 46: บอส Chimera
+- ส่วนเนื้อหาที่ 47: Jiquani's Machinarium / บอส
+- ส่วนเนื้อหาที่ 48: Jiquani's Sanctum / Soulcore 2 / บอส
+- ส่วนเนื้อหาที่ 49: Matlan Waterways
+- ส่วนเนื้อหาที่ 50: AzakBok / บอส / Spirit
+- ส่วนเนื้อหาที่ 51: สับคันโยก
+- ส่วนเนื้อหาที่ 52: The Drowned City
+- ส่วนเนื้อหาที่ 53: เข้า Molten Vault / บอส / เควส Oswald
+- ส่วนเนื้อหาที่ 54: วิ่งหา apex of filth
+- ส่วนเนื้อหาที่ 55: Apex of Filth / บอส / หา temple of Idol
+- ส่วนเนื้อหาที่ 56: Temple of Kopec
+- ส่วนเนื้อหาที่ 57: Utzaal / หาหัวใจ
+- ส่วนเนื้อหาที่ 58: Aggorat / ปักหัวใจ / BlackChamber
+- ส่วนเนื้อหาที่ 59: จบ Act 3
+- ส่วนเนื้อหาที่ 60: Act 4 ในความคิดของริบ
+- ส่วนเนื้อหาที่ 61: Isle of Kin
+- ส่วนเนื้อหาที่ 62: Kedge Bay / แต้มสกิล
+- ส่วนเนื้อหาที่ 63: Abandon Prison / Confine / บอส / Chapel
+- ส่วนเนื้อหาที่ 64: Whakapanu Island / Singing
+- ส่วนเนื้อหาที่ 65: Shrike Island
+- ส่วนเนื้อหาที่ 66: Eye of Hinekora / Halls / Max Mana / 3 ต้าน / แต้มสกิล
+- ส่วนเนื้อหาที่ 67: Aratas / The Excavation
+- ส่วนเนื้อหาที่ 68: Ngakanu / Heart of Tribe / จบแอค 4
